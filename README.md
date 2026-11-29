@@ -31,7 +31,8 @@
 
 *Opening Hymn #*  
 <div align="center">
-  <a href="https://www.churchofjesuschrist.org/study/manual/hymns/come-come-ye-saints?lang=eng">129. Where Can I Turn for Peace?
+  <a href="https://www.churchofjesuschrist.org/study/manual/hymns/come-come-ye-saints?lang=eng">203. Angels We Have Heard on
+High
 </a>
   
 
@@ -47,7 +48,7 @@
 
 *Sacrament Hymn #*  
 <div align="center">
-  <a href="https://www.churchofjesuschrist.org/study/manual/hymns/with-humble-heart?lang=eng">169. As Now We Take the Sacrament</a>
+  <a href="https://www.churchofjesuschrist.org/study/manual/hymns/with-humble-heart?lang=eng">175. O God, the Eternal Father</a>
 
 
 </div>
@@ -61,7 +62,7 @@
 
 
 *Speaker*
-<div align="center"> Brother Curtis
+<div align="center"> Sister Prater
 </div>
 
 <!---
@@ -94,7 +95,7 @@ Commandments
 *Closing Hymn #*  
 
 <div align="center">
-  <a href="https://www.churchofjesuschrist.org/study/manual/hymns/for-the-beauty-of-the-earth?lang=eng">239. Choose the Right</a>
+  <a href="https://www.churchofjesuschrist.org/study/manual/hymns/for-the-beauty-of-the-earth?lang=eng">201. Joy to the World</a>
   
 
 </div>
@@ -119,11 +120,7 @@ gate code: 3185
 
  
 
-November 20-21: Stake Young Men Campout in Riverdale at Dustin Raber Farm (both on stake calendar)
 
-November 21:  Stake YSA Temple Baptism Trip
-
-November 26:  Thanksgiving
 
 November 29: 5th Sunday  Review Come Follow Me for 2027.  May change with stake. 
 
