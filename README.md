@@ -117,9 +117,7 @@ gate code: 3185
 
 
 
- <div align="center">
-  <img src="https://github.com/AOrto/AOrto.github.io/blob/main/IMG_3679.png?raw=true" alt="">
-</div>
+
 
 
 
