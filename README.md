@@ -62,7 +62,7 @@ High
 
 
 *Speaker*
-<div align="center"> Sister Prater
+<div align="center"> You!!!! its fast sunday!!!!
 </div>
 
 <!---
