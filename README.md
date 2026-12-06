@@ -2,7 +2,7 @@
 
 
 <div align="center">
-  <img src="https://newsroom.churchofjesuschrist.org/media/1200x675/m1ypswflb14uw5jas0l9oh1ve280lp3zu5bzhhle-(1).png" alt="Logo">
+  <img src="https://www.churchofjesuschrist.org/imgs/122c24163de211eeb167eeeeac1e3d73bdc661c5/full/%21640%2C/0/default" alt="Logo">
 </div>
 
 
@@ -31,8 +31,7 @@
 
 *Opening Hymn #*  
 <div align="center">
-  <a href="https://www.churchofjesuschrist.org/study/manual/hymns/come-come-ye-saints?lang=eng">203. Angels We Have Heard on
-High
+  <a href="https://www.churchofjesuschrist.org/study/manual/hymns/come-come-ye-saints?lang=eng">212 Far, Far Away on Judea's Plains
 </a>
   
 
@@ -48,7 +47,7 @@ High
 
 *Sacrament Hymn #*  
 <div align="center">
-  <a href="https://www.churchofjesuschrist.org/study/manual/hymns/with-humble-heart?lang=eng">175. O God, the Eternal Father</a>
+  <a href="https://www.churchofjesuschrist.org/study/manual/hymns/with-humble-heart?lang=eng">181 Jesus of Nazareth, Savior and King</a>
 
 
 </div>
@@ -95,7 +94,7 @@ Commandments
 *Closing Hymn #*  
 
 <div align="center">
-  <a href="https://www.churchofjesuschrist.org/study/manual/hymns/for-the-beauty-of-the-earth?lang=eng">201. Joy to the World</a>
+  <a href="https://www.churchofjesuschrist.org/study/manual/hymns/for-the-beauty-of-the-earth?lang=eng">202 Oh, Come, All Ye Faithful</a>
   
 
 </div>
@@ -123,14 +122,6 @@ gate code: 3185
 </div>
 
 
-
-November 29: 5th Sunday  Review Come Follow Me for 2027.  May change with stake. 
-
-December:  Prater’s leaving to return to Hanford.
-
-December 3:  Bishop’s Council Meeting 7pm
-
-December 5:  5:00pm-7:00pm Branch Christmas Party
 
 December 6:  First Presidency Christmas Devotional
 
