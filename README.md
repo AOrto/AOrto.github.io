@@ -31,7 +31,7 @@
 
 *Opening Hymn #*  
 <div align="center">
-  <a href="https://www.churchofjesuschrist.org/study/manual/hymns/come-come-ye-saints?lang=eng">212 Far, Far Away on Judea's Plains
+  <a href="https://www.churchofjesuschrist.org/study/manual/hymns/come-come-ye-saints?lang=eng">209. Hark! The Herald Angels Sing
 </a>
   
 
@@ -47,7 +47,7 @@
 
 *Sacrament Hymn #*  
 <div align="center">
-  <a href="https://www.churchofjesuschrist.org/study/manual/hymns/with-humble-heart?lang=eng">181 Jesus of Nazareth, Savior and King</a>
+  <a href="https://www.churchofjesuschrist.org/study/manual/hymns/with-humble-heart?lang=eng">209. Hark! The Herald Angels Sing</a>
 
 
 </div>
@@ -61,7 +61,7 @@
 
 
 *Speaker*
-<div align="center"> You!!!! its fast sunday!!!!
+<div align="center"> Brother Williams
 </div>
 
 <!---
@@ -117,13 +117,11 @@ gate code: 3185
 
 
 
+ <img src="https://github.com/AOrto/AOrto.github.io/blob/main/IMG_3743.jpeg?raw=true" alt="">
+
+ <img src="https://github.com/AOrto/AOrto.github.io/blob/main/IMG_3742.jpeg?raw=true" alt="">
 
 
-
-
-December 6:  First Presidency Christmas Devotional
-
-December 15:  End Tithing Declaration
 
 December 20:  Sacrament Meeting Only for Church (1 hour)
 
