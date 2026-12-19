@@ -2,7 +2,7 @@
 
 
 <div align="center">
-  <img src="https://www.churchofjesuschrist.org/imgs/04f85c32130e11ef9843eeeeac1ef6279de3dd7a/full/!1600,/0/default" alt="Logo">
+  <img src="https://www.churchofjesuschrist.org/imgs/87f2ede8367dbb182358de681a101ad5fce807fd/full/!1600,/0/default" alt="Logo">
 </div>
 
 
