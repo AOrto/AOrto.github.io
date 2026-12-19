@@ -14,7 +14,7 @@
 </div>
 
 ---
-
+<!---
 *Presiding*  
 <div align="center">Brother Orton</div>
 
@@ -64,7 +64,7 @@
 <div align="center"> Brother Williams
 </div>
 
-<!---
+
 *Speaker*
 <div align="center"> Brother Prince
   
@@ -88,7 +88,7 @@ Commandments
 <div align="center"> TBA
 </div>
 
---->
+
 
 
 *Closing Hymn #*  
@@ -102,7 +102,7 @@ Commandments
 
 *Benediction*  
 <div align="center">tba</div>
-
+--->
 
 ---
 <!---
